@@ -3,9 +3,8 @@
 作成されるジョイントの軸は最初に選択したジョイントの軸と同じになります。
 
 ## 起動方法
-パスが通っているフォルダの中に入れて`InsertJointsBetween.main()`をPythonのコマンドラインで実行してください。<br>
-デフォルトだと`C:\Users\ユーザー名\Documents\maya\2024\scripts`にパスが通っていると思います。<br>
-スクリプトを全文コピーしてMayaのスクリプトエディターに張り付けて実行でも大丈夫です。
+<img width="378" height="203" alt="image" src="https://github.com/user-attachments/assets/f3441798-061c-4b72-b0f7-c48064d130ef" /><br>
+メニューバーのInsertJointsBetweenから起動できます。
 
 ## 使い方
 <img width="288" height="79" alt="image" src="https://github.com/user-attachments/assets/fd9f9cd4-cea9-4fec-ad8c-9d0044e7e69d" /><br>
