@@ -8,9 +8,9 @@
 ## 使い方
 ルートジョイントを下図の円状に順番に選択してください。<br>
 <img width="593" height="513" alt="image" src="https://github.com/user-attachments/assets/564ccd46-d02a-45e1-9c8d-7863004d6c1a" /><br>
-実行すると生成するメッシュの名前を指定するウィンドウが起動するので好きな名前を入力してApplyボタンを押してください<br>
+実行すると生成するメッシュの名前を指定するウィンドウが起動するので好きな名前を入力してApplyボタンを押してください。<br>
 <img width="186" height="130" alt="image" src="https://github.com/user-attachments/assets/0eca2bf7-82b4-407c-b708-0348f0bd3307" />
-
+下図のようにメッシュが生成されます。ケージモデル等を作成する際のガイドとして使用しています。
 <img width="511" height="469" alt="image" src="https://github.com/user-attachments/assets/cba68157-f898-4280-88d4-edd524f89537" />
 
 
