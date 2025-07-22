@@ -8,10 +8,10 @@
 ## 使い方
 <img width="272" height="323" alt="image" src="https://github.com/user-attachments/assets/a1e0352e-517d-4c76-87bf-4ff48b9d1140" /><br>
 
-Numberにチェックを入れておくと自動的に末尾に番号が振られます。<br>
+
+- **Number**：チェックを入れると、名前の末尾に連番（番号）が付きます。
 - **Name**：オブジェクトの名前に使いたい文字列を入力します。
 - **Prefix**：名前の先頭に追加する文字列を入力します。
 - **Suffix**：名前の末尾に追加する文字列を入力します。
-- **Number**：チェックを入れると、名前の末尾に連番（番号）が付きます。
 - **Search / Replace**：現在の名前から特定の文字列を検索して別の文字列に置き換えたい場合に使用します。  
   - 例：Search に "geo"、Replace に "mesh" を入力すると、"character_geo" → "character_mesh" に変換されます。
