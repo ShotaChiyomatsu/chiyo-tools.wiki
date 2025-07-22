@@ -8,7 +8,7 @@
 ## 使い方
 <img width="272" height="323" alt="image" src="https://github.com/user-attachments/assets/a1e0352e-517d-4c76-87bf-4ff48b9d1140" /><br>
 
-Numberにチェックを入れておくと自動的に接尾辞に番号が振られます。<br>
+Numberにチェックを入れておくと自動的に末尾に番号が振られます。<br>
 - **Name**：オブジェクトの名前に使いたい文字列を入力します。
 - **Prefix**：名前の先頭に追加する文字列を入力します。
 - **Suffix**：名前の末尾に追加する文字列を入力します。
