@@ -2,7 +2,7 @@
 メッシュからメッシュへスキンウェイト情報をコピーするためのツールです。
 
 ## 起動方法
-メニューバーのSkinning>CopySkinclusterから起動してください。
+メニューバーのSkinning>CopySkinclusterから起動してください。<br>
 <img width="368" height="215" alt="image" src="https://github.com/user-attachments/assets/9ee11d29-4387-453f-82d9-bd04c99c844b" />
 
 ## 使い方
