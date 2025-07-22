@@ -4,7 +4,7 @@
 
 ## 起動方法
 <img width="378" height="203" alt="image" src="https://github.com/user-attachments/assets/f3441798-061c-4b72-b0f7-c48064d130ef" /><br>
-メニューバーのInsertJointsBetweenから起動できます。
+メニューバーのRigging>InsertJointsBetweenから起動できます。
 
 ## 使い方
 <img width="288" height="79" alt="image" src="https://github.com/user-attachments/assets/fd9f9cd4-cea9-4fec-ad8c-9d0044e7e69d" /><br>
