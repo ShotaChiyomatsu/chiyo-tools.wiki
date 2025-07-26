@@ -17,7 +17,7 @@ Download ZIPからダウンロードして好きな場所に解凍してくだ�
 Mayaを起動後、上部のメニューバーにChiyoToolsと表示されていたら正常にインストール出来ています。<br>
 <img width="301" height="65" alt="image" src="https://github.com/user-attachments/assets/b122aeee-e624-4e66-a199-674560351aef" />
 
-##　各ツールごとのドキュメント
+## 各ツールごとのドキュメント
 各ツールごとのドキュメントへはツールの名前が表示されている？マークから飛べます。<br>
 <img width="412" height="249" alt="image" src="https://github.com/user-attachments/assets/480801e4-8ef1-4902-a9ae-ca308dfe8109" />
 
